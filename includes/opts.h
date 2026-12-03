@@ -1,6 +1,6 @@
 #pragma once
 
-constexpr const char *BACKEND_URL = "https://backend.starfn.de";
+constexpr const char *BACKEND_URL = "http://pjn713ky.free.tryportwarp.cc:11475";
 static const char* EPIC_DOMAINS[] = {
     "game-social.epicgames.com",
     "ol.epicgames.com",
